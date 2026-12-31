@@ -3,5 +3,7 @@ hello
 LR1/hello
 lab2
 LR2/lab2
+lab3
+LR3/lab3
 *.o
 *.out
