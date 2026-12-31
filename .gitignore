@@ -5,5 +5,10 @@ lab2
 LR2/lab2
 lab3
 LR3/lab3
+LR4/lab4_1
+LR4/lab4_2_buggy
+LR4/lab4_2_fixed
+LR4/lab4_3_buggy
+LR4/lab4_3_fixed
 *.o
 *.out
